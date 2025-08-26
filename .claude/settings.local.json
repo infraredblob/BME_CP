@@ -1,0 +1,42 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:github.com)",
+      "WebSearch",
+      "WebFetch(domain:blackiot.swiss)",
+      "WebFetch(domain:raw.githubusercontent.com)",
+      "Bash(python:*)",
+      "Bash(pip install:*)",
+      "Read(//dev/**)",
+      "Read(//dev/**)",
+      "Bash(system_profiler:*)",
+      "Bash(timeout 10 python3:*)",
+      "Bash(gtimeout:*)",
+      "Bash(git clone:*)",
+      "Bash(esptool.py:*)",
+      "Bash(esptool:*)",
+      "Bash(pio run:*)",
+      "WebFetch(domain:docs.sparkfun.com)",
+      "Bash(grep:*)",
+      "Bash(brew install:*)",
+      "Bash(brew services start:*)",
+      "Bash(mosquitto_pub:*)",
+      "Bash(pip3 install:*)",
+      "Bash(timeout:*)",
+      "Bash(mosquitto_sub:*)",
+      "Bash(chmod:*)",
+      "Bash(screen:*)",
+      "Bash(pkill:*)",
+      "Bash(idf.py build:*)",
+      "Bash(lsof:*)",
+      "Bash(kill:*)",
+      "Bash(pio:*)",
+      "WebFetch(domain:www.bosch-sensortec.com)"
+    ],
+    "deny": [],
+    "ask": [],
+    "additionalDirectories": [
+      "/dev"
+    ]
+  }
+}
