@@ -2,6 +2,8 @@
 
 Real-time monitoring platform for multi-sensor environmental data collection with focus on gas detection and air quality metrics.
 
+**Status**: Active Development | v0.2.1
+
 ## Test Case Data Collection
 
 ### Current Sensor Configuration
